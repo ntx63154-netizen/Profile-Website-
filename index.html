@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>King Zailo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Fira+Code:wght@500&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #000;
+            color: white;
+        }
+
+        .card {
+            position: relative;
+            width: 350px;
+            height: 450px;
+            background: rgba(0, 0, 0, 0.9);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            border: 1px solid rgba(255, 0, 0, 0.2);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            width: 180px;
+            height: 140%;
+            background: linear-gradient(#ff0000, #330000);
+            animation: rotate 4s linear infinite;
+        }
+
+        .card::after {
+            content: '';
+            position: absolute;
+            inset: 4px;
+            background: #0a0505;
+            border-radius: 16px;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            width: 100%;
+            padding: 20px;
+        }
+
+        .img-box {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            padding: 3px;
+            background: linear-gradient(45deg, #ff0000, #000);
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #000;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+        }
+
+        .dev-title {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #ff0000;
+            transform: scale(1.2);
+        }
+
+        .typing {
+            font-family: 'Fira Code', monospace;
+            font-size: 1.1rem;
+            color: #ff0000;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="content">
+        <div class="img-box">
+            <img src="a.jpg" alt="Profile">
+        </div>
+
+        <h2>King Zailo</h2>
+        <p class="dev-title">Creative Developer</p>
+
+        <div class="social-icons">
+            <a href="https://github.com/ntx63154-netizen" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.instagram.com/mythic_zailo" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://discord.gg/yqz7ZYDTg5" target="_blank">
+                <i class="fab fa-discord"></i>
+            </a>
+        </div>
+
+        <div class="typing">Full Stack Developer</div>
+
+    </div>
+</div>
+
+</body>
+</html>
